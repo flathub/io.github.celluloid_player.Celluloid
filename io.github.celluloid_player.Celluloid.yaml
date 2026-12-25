@@ -132,7 +132,6 @@ modules:
               - --disable-doc
               - --disable-programs
               - --disable-encoders
-              - --disable-muxers
               - --enable-encoder=png
               - --enable-encoder=libjxl
               - --enable-libv4l2
